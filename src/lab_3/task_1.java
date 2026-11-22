@@ -53,7 +53,7 @@ public class task_1 {
 
         System.out.println("ЗАВДАННЯ №11");
 
-        // Генерація та перевірка 5 масивів
+        //Генерація та перевірка 5 масивів
         for (int i = 0; i < 5; i++) {
 
             int[] array = generateRandomArray();
