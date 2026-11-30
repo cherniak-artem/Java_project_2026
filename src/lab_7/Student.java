@@ -1,5 +1,7 @@
 package lab_7;
 
+import java.util.Objects;
+
 public class Student {
 
     private String firstName;
@@ -30,6 +32,29 @@ public class Student {
 
     public double getAverageGrade() {
         return averageGrade;
+    }
+
+    // Порівняння студентів за номером залікової книжки.
+    @Override
+    public boolean equals(Object obj) {
+
+        if (this == obj) {
+            return true;
+        }
+
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
+
+        Student student = (Student) obj;
+
+        return recordBookNumber == student.recordBookNumber;
+    }
+
+    // Формування хеш-коду за номером залікової книжки.
+    @Override
+    public int hashCode() {
+        return Objects.hash(recordBookNumber);
     }
 
     @Override
