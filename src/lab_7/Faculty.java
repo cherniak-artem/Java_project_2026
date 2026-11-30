@@ -26,7 +26,7 @@ public class Faculty {
         students.add(student);
     }
 
-    // Порівняння факультетів за назвою.
+    //Порівняння факультетів за назвою.
     @Override
     public boolean equals(Object obj) {
 

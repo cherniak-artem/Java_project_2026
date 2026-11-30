@@ -27,7 +27,7 @@ public class Institute {
         faculties.add(faculty);
     }
 
-    // Формування статистики кількості студентів на кожному факультеті за допомогою Map.
+    //Формування статистики кількості студентів на кожному факультеті за допомогою Map.
     public Map<String, Integer> getFacultyStatistics() {
 
         Map<String, Integer> statistics = new HashMap<>();

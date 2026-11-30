@@ -34,7 +34,7 @@ public class Student {
         return averageGrade;
     }
 
-    // Порівняння студентів за номером залікової книжки.
+    //Порівняння студентів за номером залікової книжки.
     @Override
     public boolean equals(Object obj) {
 
@@ -51,7 +51,6 @@ public class Student {
         return recordBookNumber == student.recordBookNumber;
     }
 
-    // Формування хеш-коду за номером залікової книжки.
     @Override
     public int hashCode() {
         return Objects.hash(recordBookNumber);
